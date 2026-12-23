@@ -90,7 +90,7 @@ class lcd:
     self.write_four_bits(mode | ((cmd << 4) & 0xF0))
 
   def display_string(self, string: str, line: int) -> None:
-    """display a string on the given line of the display, 1 or 2, string is truncated to 16 chars and centred"""
+    """display a string on the given line of the display, string is truncated to 16 chars and centred"""
     centered_string = string.center(20)
     if line == 1:
       self.write(0x80)

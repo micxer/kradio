@@ -1,6 +1,8 @@
 from unittest.mock import MagicMock, patch
 import time
 
+import pytest
+
 with patch("kradio.display_manager.lcd"):
     from kradio.display_manager import DisplayManager, LCD_WIDTH, SCROLL_INTERVAL
 
@@ -70,3 +72,26 @@ def test_text_change_resets_scroll():
     mgr.set("New song", "", "", "")
     with mgr._lock:
         assert mgr._scroll_pos[1] == 0
+
+
+def test_long_text_pauses_at_end_of_scroll():
+    with patch("kradio.display_manager.lcd"), patch("kradio.display_manager.threading.Thread"):
+        mgr = DisplayManager()
+
+    text = "This is a rolling text"
+    end_position = len(text) - LCD_WIDTH
+    with mgr._lock:
+        mgr._desired[1] = text
+        mgr._scroll_pos[1] = end_position
+        mgr._last_scroll[1] = 0.0
+
+    class StopWorker(Exception):
+        pass
+
+    with patch("kradio.display_manager.monotonic", return_value=SCROLL_INTERVAL * 2), \
+            patch("kradio.display_manager.sleep", side_effect=StopWorker):
+        with pytest.raises(StopWorker):
+            mgr._run()
+
+    with mgr._lock:
+        assert mgr._scroll_pos[1] == end_position
