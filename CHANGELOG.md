@@ -2,6 +2,65 @@
 
 <!-- version list -->
 
+## v1.3.0 (2026-12-23)
+
+### Chores
+
+- **deps**: Bump certifi from 2026.6.17 to 2026.10.19
+  ([#58](https://github.com/micxer/kradio/pull/58),
+  [`413c7af`](https://github.com/micxer/kradio/commit/413c7af47821a76a2bf48e372a9bfe44f53f3b23))
+
+- **deps**: Bump gitpython from 3.1.59 to 3.1.62 ([#53](https://github.com/micxer/kradio/pull/53),
+  [`698bf1c`](https://github.com/micxer/kradio/commit/698bf1cb7be8c170690082512f5caeed15e0e5cd))
+
+- **deps**: Bump gitpython from 3.1.62 to 3.2.1 ([#57](https://github.com/micxer/kradio/pull/57),
+  [`15c8dab`](https://github.com/micxer/kradio/commit/15c8dab0a59c7c71e52c180509f5710005d5f435))
+
+- **deps**: Bump urllib3 from 2.7.0 to 2.8.0 ([#54](https://github.com/micxer/kradio/pull/54),
+  [`612004f`](https://github.com/micxer/kradio/commit/612004ff1f11d8dfaf7e2b41201fcebd3c8a7bd9))
+
+- **deps**: Update actions/attest-build-provenance action to v4.2.2
+  ([#51](https://github.com/micxer/kradio/pull/51),
+  [`5031093`](https://github.com/micxer/kradio/commit/50310930dbe441429802e94c4898ac0677b0d78d))
+
+- **deps**: Update actions/create-github-app-token action to v3.3.0
+  ([#55](https://github.com/micxer/kradio/pull/55),
+  [`2a7b686`](https://github.com/micxer/kradio/commit/2a7b68611ddef5628f0effb192ef113973c97fa7))
+
+- **deps**: Update actions/create-github-app-token action to v3.4.0
+  ([#61](https://github.com/micxer/kradio/pull/61),
+  [`e8df281`](https://github.com/micxer/kradio/commit/e8df2812bf76010760b0584e587271a88ed5f7a9))
+
+- **deps**: Update actions/create-github-app-token action to v3.5.0
+  ([#64](https://github.com/micxer/kradio/pull/64),
+  [`4c22695`](https://github.com/micxer/kradio/commit/4c2269520d8478be3e985ad03d9041150c03f055))
+
+- **deps**: Update astral-sh/setup-uv action to v10
+  ([#52](https://github.com/micxer/kradio/pull/52),
+  [`53f90a4`](https://github.com/micxer/kradio/commit/53f90a4c891c5daff07c46839e96e75c73764c3a))
+
+- **deps**: Update astral-sh/setup-uv action to v10.3.3
+  ([#56](https://github.com/micxer/kradio/pull/56),
+  [`72442da`](https://github.com/micxer/kradio/commit/72442da283f9a45c0f73b83fc5e50a2a473da135))
+
+- **deps**: Update astral-sh/setup-uv action to v10.4.0
+  ([#62](https://github.com/micxer/kradio/pull/62),
+  [`299c8be`](https://github.com/micxer/kradio/commit/299c8be134f521a4a4a6e906e422f67029457bd9))
+
+- **deps**: Update astral-sh/setup-uv action to v10.4.2
+  ([#63](https://github.com/micxer/kradio/pull/63),
+  [`2c61ebb`](https://github.com/micxer/kradio/commit/2c61ebb83d2bdb78c2d39f95c8091b6f5b057c2d))
+
+- **deps**: Update dependency pylint to v4.0.9 [security]
+  ([#60](https://github.com/micxer/kradio/pull/60),
+  [`a752455`](https://github.com/micxer/kradio/commit/a75245526ba665f70ba46c3190c39452b24a58a5))
+
+### Features
+
+- Pause scrolling end of line ([#65](https://github.com/micxer/kradio/pull/65),
+  [`4ba5cb8`](https://github.com/micxer/kradio/commit/4ba5cb8e146a326303c38cc3ad831b9972170efa))
+
+
 ## v1.2.2 (2026-09-22)
 
 ### Bug Fixes
